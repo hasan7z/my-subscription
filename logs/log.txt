@@ -99636,3 +99636,25 @@
 [2026-12-10T09:13:22.225546] ❌ Error sending file output/best_GR.txt: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-10T09:13:23.416075] 📤 File sent: subscription_base64.txt
 [2026-12-10T09:13:23.416990] ✅ Notification complete: 8 files sent.
+[2026-12-10T21:50:28.770013] 🚀 Starting Multi-File Universal Rotation...
+[2026-12-10T21:50:28.802224] ✅ Generated output/vless_1.txt (2500 configs)
+[2026-12-10T21:50:28.803122] ✅ Generated output/vless_2.txt (2500 configs)
+[2026-12-10T21:50:28.803876] ✅ Generated output/vless_3.txt (2500 configs)
+[2026-12-10T21:50:28.803950] 🔄 vless rotation complete: 3 files created. Next index: 15858
+[2026-12-10T21:50:28.806731] ✅ Generated output/trojan_1.txt (54 configs)
+[2026-12-10T21:50:28.806825] ✅ Generated output/trojan_2.txt (50 configs)
+[2026-12-10T21:50:28.806906] ✅ Generated output/trojan_3.txt (46 configs)
+[2026-12-10T21:50:28.806965] 🔄 trojan rotation complete: 3 files created. Next index: 28
+[2026-12-10T21:50:28.811214] ✅ Generated output/vmess_1.txt (2500 configs)
+[2026-12-10T21:50:28.812024] ✅ Generated output/vmess_2.txt (2500 configs)
+[2026-12-10T21:50:28.812828] ✅ Generated output/vmess_3.txt (2500 configs)
+[2026-12-10T21:50:28.812899] 🔄 vmess rotation complete: 3 files created. Next index: 2438
+[2026-12-10T21:50:28.910615] ✅ Generated output/reality_1.txt (2500 configs)
+[2026-12-10T21:50:28.911458] ✅ Generated output/reality_2.txt (2500 configs)
+[2026-12-10T21:50:28.912351] ✅ Generated output/reality_3.txt (2500 configs)
+[2026-12-10T21:50:28.912430] 🔄 reality rotation complete: 3 files created. Next index: 51825
+[2026-12-10T21:50:29.075552] ✅ Generated output/iran_1.txt (2500 configs)
+[2026-12-10T21:50:29.076590] ✅ Generated output/iran_2.txt (2500 configs)
+[2026-12-10T21:50:29.077700] ✅ Generated output/iran_3.txt (2500 configs)
+[2026-12-10T21:50:29.077777] 🔄 iran rotation complete: 3 files created. Next index: 131730
+[2026-12-10T21:50:29.094616] ✅ Multi-File Rotation completed: 5/5 protocols processed.
