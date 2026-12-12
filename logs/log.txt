@@ -99886,3 +99886,95 @@
 [2026-12-12T09:03:53.902019] ✅ Generated output/iran_3.txt (2500 configs)
 [2026-12-12T09:03:53.902068] 🔄 iran rotation complete: 3 files created. Next index: 136730
 [2026-12-12T09:03:53.912336] ✅ Multi-File Rotation completed: 5/5 protocols processed.
+[2026-12-12T13:52:12.669973] ============================================================
+[2026-12-12T13:52:12.670018] 🔄 STARTING CONFIG MERGE WITH DEDUPLICATION
+[2026-12-12T13:52:12.670038] ============================================================
+[2026-12-12T13:52:12.670085] 📥 Found 21 sources
+[2026-12-12T13:52:12.670107] 📥 Fetching: https://raw.githubusercontent.com/MahsaNetConfigTopic/config/refs/heads/main/xray_final.txt
+[2026-12-12T13:52:12.745267]    ❌ HTTP 404
+[2026-12-12T13:52:12.745354] 📥 Fetching: https://github.com/sakha1370/OpenRay/raw/refs/heads/main/output/all_valid_proxies.txt
+[2026-12-12T13:52:13.080063]    ✅ Extracted 5877 configs
+[2026-12-12T13:52:13.080144] 📥 Fetching: https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt
+[2026-12-12T13:52:18.616615]    ✅ Extracted 420430 configs
+[2026-12-12T13:52:18.616736] 📥 Fetching: https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt
+[2026-12-12T13:52:20.570772]    ✅ Extracted 10275 configs
+[2026-12-12T13:52:20.570859] 📥 Fetching: https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt
+[2026-12-12T13:52:20.674410]    ✅ Extracted 853 configs
+[2026-12-12T13:52:20.674479] 📥 Fetching: https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
+[2026-12-12T13:52:20.724940]    ✅ Extracted 132 configs
+[2026-12-12T13:52:20.725006] 📥 Fetching: https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt
+[2026-12-12T13:52:20.834613]    ✅ Extracted 362 configs
+[2026-12-12T13:52:20.834685] 📥 Fetching: https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vless.txt
+[2026-12-12T13:52:20.929335]    ✅ Extracted 241 configs
+[2026-12-12T13:52:20.929392] 📥 Fetching: https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt
+[2026-12-12T13:52:21.025247]    ✅ Extracted 591 configs
+[2026-12-12T13:52:21.025326] 📥 Fetching: https://github.com/VOID-Anonymity/V.O.I.D-VPN_Bypass/raw/refs/heads/main/url_work.txt
+[2026-12-12T13:52:21.378060]    ✅ Extracted 525 configs
+[2026-12-12T13:52:21.378124] 📥 Fetching: https://raw.githubusercontent.com/miladtahanian/Config-Collector/refs/heads/main/mixed_iran.txt
+[2026-12-12T13:52:21.478865]    ✅ Extracted 531 configs
+[2026-12-12T13:52:21.478930] 📥 Fetching: https://github.com/MhdiTaheri/V2rayCollector_Py/raw/refs/heads/main/sub/Mix/mix.txt
+[2026-12-12T13:52:21.816723]    ✅ Extracted 400 configs
+[2026-12-12T13:52:21.816794] 📥 Fetching: https://github.com/MhdiTaheri/V2rayCollector/raw/refs/heads/main/sub/mix
+[2026-12-12T13:52:22.220258]    ✅ Extracted 1807 configs
+[2026-12-12T13:52:22.220330] 📥 Fetching: https://github.com/Argh94/Proxy-List/raw/refs/heads/main/All_Config.txt
+[2026-12-12T13:52:23.806950]    ✅ Extracted 2506 configs
+[2026-12-12T13:52:23.807043] 📥 Fetching: https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt
+[2026-12-12T13:52:24.598526]    ✅ Extracted 33788 configs
+[2026-12-12T13:52:24.598623] 📥 Fetching: https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri
+[2026-12-12T13:52:24.653500]    ✅ Extracted 297 configs
+[2026-12-12T13:52:24.653550] 📥 Fetching: https://github.com/igareck/vpn-configs-for-russia/raw/refs/heads/main/BLACK_VLESS_RUS.txt
+[2026-12-12T13:52:24.913526]    ✅ Extracted 234 configs
+[2026-12-12T13:52:24.913588] 📥 Fetching: https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt
+[2026-12-12T13:52:25.006429]    ✅ Extracted 263 configs
+[2026-12-12T13:52:25.006501] 📥 Fetching: https://raw.githubusercontent.com/amir-reza-bijandi/v2ray-configs/main/configs.txt
+[2026-12-12T13:52:25.076321]    ❌ HTTP 404
+[2026-12-12T13:52:25.076409] 📥 Fetching: https://raw.githubusercontent.com/Seyedhub/Subscription/main/sub.txt
+[2026-12-12T13:52:25.203050]    ✅ Extracted 19 configs
+[2026-12-12T13:52:25.203123] 📥 Fetching: https://raw.githubusercontent.com/Seyedhub/Subscription/master/sub.txt
+[2026-12-12T13:52:25.339717]    ✅ Extracted 19 configs
+[2026-12-12T13:52:25.339783] 📊 Merge Stats:
+[2026-12-12T13:52:25.339801]    ├ Total configs found: 479150
+[2026-12-12T13:52:25.339817]    ├ Duplicates removed: 33919
+[2026-12-12T13:52:25.339831]    ├ New configs added: 445231
+[2026-12-12T13:52:25.339845]    └ Total unique in DB: 445231
+[2026-12-12T13:52:26.167840] 📊 Database size: 175.90MB (Limit: 48.0MB)
+[2026-12-12T13:52:26.167947] ⚠️ CRITICAL: Database exceeds 48.0MB!
+[2026-12-12T13:52:26.167965] 🔄 Activating Smart Trim: Keeping only highest-quality configs...
+[2026-12-12T13:52:27.270729] ✅ Smart Trim Complete: Kept top 90000 configs
+[2026-12-12T13:52:27.473392] 📉 New size: 37.86MB
+[2026-12-12T13:52:27.746081] 💾 Database saved: 37.86MB
+[2026-12-12T13:52:27.835201] ============================================================
+[2026-12-12T13:52:27.835296] 🔄 CONFIG MERGE COMPLETE
+[2026-12-12T13:52:27.835314] ============================================================
+[2026-12-12T13:52:27.964134] Loading DB...
+[2026-12-12T13:52:28.280210] Calculating Country-Boosted scores...
+[2026-12-12T13:52:28.426436] Total unique configs (Fingerprint verified): 90000
+[2026-12-12T13:52:28.670274] ✅ Wrote 22 TROJAN configs
+[2026-12-12T13:52:28.810380] ✅ Wrote 89978 REALITY configs
+[2026-12-12T13:52:28.812470] ✅ Wrote 5363 CLOUDFLARE optimized configs
+[2026-12-12T13:52:28.815657] ✅ Generated subscription_base64.txt (2000 ROTATED configs, shuffled from top 5000)
+[2026-12-12T13:52:28.866550] ============================================================
+[2026-12-12T13:52:28.866596] 🏆 STARTING JOJO STYLE (50/50 Chance Mode)
+[2026-12-12T13:52:28.866615] ============================================================
+[2026-12-12T13:52:29.176994] ✅ Database loaded: 90000 total configs
+[2026-12-12T13:52:29.284547] 📊 Scored 15274 valid configs
+[2026-12-12T13:52:29.284669] 🔄 50/50 Shuffle: Picked 30 configs from top 200
+[2026-12-12T13:52:29.284817] ✅ SUCCESS: Generated output/jojo_style.txt (Base64) with 30 configs
+[2026-12-12T13:52:29.284846]    📊 Average score: 73.8
+[2026-12-12T13:52:29.284859] ============================================================
+[2026-12-12T13:52:29.284872] 🏆 JOJO STYLE GENERATION COMPLETE
+[2026-12-12T13:52:29.284885] ============================================================
+[2026-12-12T13:52:29.364250] ✅ Rotation successful: Extracted 500 configs (Index 23000 to 23499) to output/rotation_500.txt
+[2026-12-12T13:52:29.449388] 📋 Report saved to reports/status_report.md
+[2026-12-12T13:52:29.953720] 📤 Status message sent to Telegram
+[2026-12-12T13:52:29.954435] 📎 Sending files as documents...
+[2026-12-12T13:52:30.679938] 📤 File sent: rotation_500.txt
+[2026-12-12T13:52:31.664465] 📤 File sent: iran_1.txt
+[2026-12-12T13:52:32.808468] 📤 File sent: vless_1.txt
+[2026-12-12T13:52:33.372339] 📤 File sent: trojan_1.txt
+[2026-12-12T13:52:34.662660] 📤 File sent: reality_1.txt
+[2026-12-12T13:52:35.364963] 📤 File sent: jojo_style.txt
+[2026-12-12T13:52:35.778770] 📤 File sent: warp.txt
+[2026-12-12T13:52:36.474521] 📤 File sent: best_GR.txt
+[2026-12-12T13:52:37.565272] 📤 File sent: subscription_base64.txt
+[2026-12-12T13:52:37.566168] ✅ Notification complete: 9 files sent.
