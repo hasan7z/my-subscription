@@ -102214,3 +102214,25 @@
 [2026-12-20T03:52:00.369607] 📤 File sent: best_GR.txt
 [2026-12-20T03:52:01.989355] 📤 File sent: subscription_base64.txt
 [2026-12-20T03:52:01.990362] ✅ Notification complete: 9 files sent.
+[2026-12-20T11:29:59.914807] 🚀 Starting Multi-File Universal Rotation...
+[2026-12-20T11:29:59.941378] ✅ Generated output/vless_1.txt (2500 configs)
+[2026-12-20T11:29:59.942078] ✅ Generated output/vless_2.txt (2500 configs)
+[2026-12-20T11:29:59.942712] ✅ Generated output/vless_3.txt (2500 configs)
+[2026-12-20T11:29:59.942756] 🔄 vless rotation complete: 3 files created. Next index: 18184
+[2026-12-20T11:29:59.944861] ✅ Generated output/trojan_1.txt (28 configs)
+[2026-12-20T11:29:59.944903] ✅ Generated output/trojan_2.txt (27 configs)
+[2026-12-20T11:29:59.944973] ✅ Generated output/trojan_3.txt (26 configs)
+[2026-12-20T11:29:59.945006] 🔄 trojan rotation complete: 3 files created. Next index: 15
+[2026-12-20T11:29:59.948422] ✅ Generated output/vmess_1.txt (2500 configs)
+[2026-12-20T11:29:59.949109] ✅ Generated output/vmess_2.txt (2500 configs)
+[2026-12-20T11:29:59.949695] ✅ Generated output/vmess_3.txt (2500 configs)
+[2026-12-20T11:29:59.949733] 🔄 vmess rotation complete: 3 files created. Next index: 725
+[2026-12-20T11:30:00.028006] ✅ Generated output/reality_1.txt (2500 configs)
+[2026-12-20T11:30:00.028565] ✅ Generated output/reality_2.txt (2500 configs)
+[2026-12-20T11:30:00.029188] ✅ Generated output/reality_3.txt (2500 configs)
+[2026-12-20T11:30:00.029230] 🔄 reality rotation complete: 3 files created. Next index: 14346
+[2026-12-20T11:30:00.157674] ✅ Generated output/iran_1.txt (2500 configs)
+[2026-12-20T11:30:00.158294] ✅ Generated output/iran_2.txt (2500 configs)
+[2026-12-20T11:30:00.158831] ✅ Generated output/iran_3.txt (2500 configs)
+[2026-12-20T11:30:00.158872] 🔄 iran rotation complete: 3 files created. Next index: 38403
+[2026-12-20T11:30:00.171493] ✅ Multi-File Rotation completed: 5/5 protocols processed.
